@@ -9,7 +9,11 @@ query parameters. Existing privacy, licence and component-source archive URLs
 remain available for the earlier Play development candidate they document;
 the shared-content landing page and its Android association are unchanged.
 
-Serve this directory as the web root; all navigation is rooted at `/`. GitHub Pages can serve it as the `noire342.github.io` user site. Generation alone does not publish anything.
+The Qlyph card opens the live Qlyph Studio and optical decoder hosted at
+https://noire342.github.io/Qlyph/ (from the `noire342/Qlyph` repository).
+
+Serve this directory as the web root; all navigation is rooted at `/`. GitHub Pages
+serves it as the `noire342.github.io` user site. Generation alone does not publish anything.
 
 `/approssimazione/` presents the approximate-time Wear OS project in English.
 The interactive clock is an original web illustration of the concept, not an
@@ -17,18 +21,7 @@ app screenshot or a reproduction of its implementation. It runs locally, with
 no network requests, storage or analytics. The project information reflects the
 creator's description; no unverified download or availability claim is made.
 Its styles and script are isolated from the Nyanime pages. The root homepage
-remains a project-card index. The Moon Patches card links to `/moon-patches/`;
-its supplied PNG retains its original transparency.
-
-`/moon-patches/` presents the independent Morphe-compatible patch bundle in
-English, with a source-copy control, installation steps, room features and
-explicit experimental compatibility limits. Information comes from the public
-Moon README, installation guide, privacy document and validation record.
-Downloads lead to the project's releases; no YouTube APK is hosted here.
-The page links to the GPL licence, corresponding source and third-party notices.
-Its isolated CSS/JavaScript adds optional one-shot reveals and respects reduced
-motion. Installation information and native FAQ controls work without JavaScript;
-the page sends no analytics or background requests to external services.
+remains a three-card project index (`Approssimazione`, `Nyanime`, `Qlyph`).
 
 The root index loads `assets/projects-motion.css` for a staggered entrance and
 subtle card, logo and arrow feedback. Motion uses CSS only, runs once on entry,

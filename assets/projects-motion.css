@@ -22,8 +22,12 @@
   --project-light: #ffa8af14;
   animation-delay: 80ms;
 }
-.project-index .project-card.moon-patches { animation-delay: 160ms; }
-.project-index .moon-symbol { object-fit: contain; }
+.project-index .project-card.qlyph {
+  --project-edge: #00daf86b;
+  --project-light: #00daf814;
+  animation-delay: 160ms;
+}
+.project-index .qlyph-symbol { object-fit: contain; }
 .project-index .project-status {
   position: absolute;
   top: 30px;
@@ -78,13 +82,13 @@
 .project-index a.project-card:active { transform: scale(.99); transition-duration: 150ms; }
 @media (max-width: 1100px) {
   .project-index .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .project-index .moon-patches { grid-column: 1 / -1; justify-self: center; width: calc((100% - 22px) / 2); }
+  .project-index .qlyph { grid-column: 1 / -1; justify-self: center; width: calc((100% - 22px) / 2); }
 }
 @media (max-width: 600px) {
   .project-index { --project-rise: 8px; }
   .project-index .project-landing { width: calc(100% - 32px); }
   .project-index .project-grid { grid-template-columns: 1fr; }
-  .project-index .moon-patches { grid-column: auto; justify-self: stretch; width: auto; }
+  .project-index .qlyph { grid-column: auto; justify-self: stretch; width: auto; }
   .project-index .project-status { top: 24px; right: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
